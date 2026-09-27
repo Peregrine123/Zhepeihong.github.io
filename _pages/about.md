@@ -14,8 +14,6 @@ profile:
   more_info: |
     <p class="student-contact-name">洪喆沛</p>
     <div class="address">
-      <p>School of Artificial Intelligence, South China Normal University</p>
-      <p>Foshan, Guangdong, China</p>
       <p class="student-links">
         <a href="https://dblp.org/pid/430/1497.html" title="DBLP" target="_blank" rel="noopener"><i class="ai ai-dblp"></i></a>
         <a href="https://github.com/Peregrine123" title="GitHub" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i></a>
@@ -53,5 +51,6 @@ I am an undergraduate student at the [School of Artificial Intelligence, South C
 
 Background:
 
-- B.Eng. candidate in Software Engineering at [South China Normal University](https://www.scnu.edu.cn/), 2023-2027.
+- Bachelor at [South China Normal University](https://www.scnu.edu.cn/), 2023-2027.
+- Master's student at [Xiamen University](https://www.xmu.edu.cn/), 2027-2030, affiliated with the [Media Analytics & Computing Laboratory (MAC Lab)](https://mac.xmu.edu.cn/) and advised by [Hui Li](https://lihui.info/).
 - Student researcher working on LLM post-training, reinforcement learning, and agentic AI systems.

@@ -16,8 +16,6 @@ profile:
   more_info: |
     <p class="student-contact-name">洪喆沛</p>
     <div class="address">
-      <p>华南师范大学 人工智能学院</p>
-      <p>中国 广东 佛山</p>
       <p class="student-links">
         <a href="https://dblp.org/pid/430/1497.html" title="DBLP" target="_blank" rel="noopener"><i class="ai ai-dblp"></i></a>
         <a href="https://github.com/Peregrine123" title="GitHub" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i></a>
@@ -55,5 +53,6 @@ latest_posts:
 
 背景：
 
-- 2023-2027 年就读于[华南师范大学](https://www.scnu.edu.cn/)，软件工程本科在读。
+- 2023-2027 年就读于[华南师范大学](https://www.scnu.edu.cn/)，本科。
+- 2027-2030 年就读于[厦门大学](https://www.xmu.edu.cn/)，硕士研究生，加入[媒体分析与计算实验室（MAC 实验室）](https://mac.xmu.edu.cn/)，导师：[李辉（Hui Li）](https://lihui.info/)。
 - 目前作为学生研究者，主要关注大模型后训练、强化学习与 Agentic AI 系统。
